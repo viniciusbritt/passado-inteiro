@@ -1,0 +1,30 @@
+{
+  "largura": 1920, "altura": 1080, "fps": 30,
+  "cores": {
+    "fundo": "#f5f1e5", "fundo2": "#e9e2cf", "texto": "#212419", "destaque": "#f7cd24",
+    "secundaria": "#c63f36", "painel": "#faf8ec", "textoSuave": "#5a5a4c",
+    "papel": "#faf8ec", "tinta": "#212419", "tarja": "#1b1d1a", "vermelho": "#c63f36", "vermelhoNumero": "#c44b49",
+    "halo": "#f3f3eb", "terra": "#878257", "mar": "#4c6d82", "contornoMapa": "#2b2a1f",
+    "norte": "#9c4a3c", "sul": "#4e6e9a"
+  },
+  "fontes": [
+    {"familia": "Luckiest Guy", "arquivo": "luckiest-guy-latin-400-normal.woff2", "peso": "400"},
+    {"familia": "Patrick Hand SC", "arquivo": "patrick-hand-sc-latin-400-normal.woff2", "peso": "400"}
+  ],
+  "fonteTitulo": "Luckiest Guy",
+  "fonteTexto": "Patrick Hand SC",
+  "legenda": {
+    "modo": "karaoke",
+    "posicao": "inferior",
+    "tamanho": 58, "peso": 400, "maiusculas": true, "maxPalavras": 6,
+    "corAtual": "#c63f36", "corFalada": "#212419", "corFutura": "rgba(33,36,25,0.38)",
+    "contorno": 0, "corContorno": "#000000",
+    "fundo": "#faf8ec", "raio": 3, "margemInferior": 70,
+    "escalaPalavraAtual": 1.0,
+    "sombra": "0 10px 26px rgba(0,0,0,0.35)", "rotacao": -0.6
+  },
+  "transicao": {"tipo": "corte", "duracao_s": 0, "ancora": "inicio_proxima"},
+  "movimento": {"tipo": "zoom_lento", "intensidade": 0},
+  "vinheta": 0,
+  "grao": 0
+}
