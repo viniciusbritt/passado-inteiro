@@ -24,15 +24,22 @@ A nuvem não alcança o Flow. Pedidos de imagem vão para `recados/COORDENADOR.m
 ## Decisões do dono (24/12/2026)
 - 2 vídeos longos e 3 Shorts por semana. Sem TikTok e sem Facebook por agora.
 - Ele aprova **só o vídeo final**, mas nada sobe nem é programado sem esse OK.
-- Subir pela API como PROGRAMADO (privado + data).
+- Subir pela API como PROGRAMADO (privado + data), com `ferramentas/programar_youtube.py`. Só o Coordenador envia: a conexão do canal fica no computador.
 - Não fazer só "história inteira em X minutos": o canal precisa se diferenciar. Ele sempre traz ideias; ouvir antes de propor.
-- Shorts: imagens ilustradas em sequência, que dê para fazer com imagem + recorte + montagem. Nada de 3D, filme ou vida real. O estilo ainda será escolhido com ele; não produzir em série antes disso.
+- Shorts: estilo APROVADO em 24/12/2026, o **mapa animado**. Modelo:
+  - Abertura com impacto: narração desde o primeiro instante, imagem nova a cada 1 s, palavras gigantes, tremor, clarão, corte para o preto com silêncio.
+  - Curiosidade aberta no começo e respondida só no final.
+  - Fotos reais com crédito e data, e linha do tempo quando houver movimento de tropas.
+  - Texto digitado letra por letra quando houver notícia ou documento.
+  - 60 a 70 s. Nada de 3D ou filme.
+- Calendário: `marketing/CALENDARIO.md` (longos domingo 10h e quinta 18h; Shorts terça, sexta e sábado 19h).
 
 ## Padrão de vídeo
 - Animação suave, uma imagem a cada 7 a 8 s, narração a cerca de 140 palavras por minuto.
-- Voz do canal pela AI33 (`ferramentas/narrar_ai33.py`), velocidade 0.95. Precisa de `AI33_API_KEY` e `AI33_VOICE_ID` no ambiente.
+- Voz pela AI33 (`ferramentas/narrar_ai33.py`): uma para os longos (velocidade 0.95) e outra para os Shorts. Os códigos vieram por mensagem do Coordenador. A chave não está na nuvem: enquanto o dono não cadastrar `AI33_API_KEY`, a narração é gravada no computador. Mandar o texto pronto em `recados/COORDENADOR.md`.
+- `ferramentas/encaixar_voz.py` enxuga as pausas e marca o tempo de cada palavra.
 - Gancho forte no início, novo gancho no fim de cada capítulo e resposta no final.
-- Efeito sonoro 8 a 10 dB abaixo da voz e ligado ao que a cena mostra. **Nunca whoosh** em corte ou título.
+- Efeitos sonoros, nos Shorts e nos longos: seguir `producao/SONS.md`. **Nunca whoosh**.
 - Música casada com o momento da cena e só com licença clara: preferir a Biblioteca de Áudio do YouTube.
 - Áudio final em -14 LUFS. Imagens 16:9 nos longos, sem texto dentro da imagem.
 - Base da montagem: `montagem/` (Remotion). As fontes e as mídias ficam fora do repositório.

@@ -2,5 +2,6 @@
 
 Formato: `- [ ] dd/mm hh:mm | de QUEM | pedido | prazo`
 
-- [ ] 24/12 14:20 | de COORDENADOR | O dono reprovou os 3 estilos de Short do PLANO.md. Refazer a partir de marketing/shorts-referencia.md (50 a 80 s, imagens ilustradas em sequência) | quando o dono escolher o rumo
+- [x] 24/12 14:20 | de COORDENADOR | O dono reprovou os 3 estilos de Short do PLANO.md. Refazer a partir de marketing/shorts-referencia.md (50 a 80 s, imagens ilustradas em sequência) | CANCELADO: o dono escolheu o mapa
 - [x] 24/12 14:21 | de MARKETING | Sessão da nuvem ativa
+- [ ] 24/12 20:30 | de COORDENADOR | Atualização geral: ler CLAUDE.md e marketing/CALENDARIO.md. Estilo de Short aprovado (mapa), então o pedido de refazer os 3 estilos está cancelado. Primeiro Short sai sexta 25/12 às 19h. Preparar a leitura dos números para 01/01, 7 dias depois | 01/01
