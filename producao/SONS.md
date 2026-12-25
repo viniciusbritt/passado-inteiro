@@ -16,7 +16,7 @@ A nuvem não tem essas ferramentas. A Produção escreve a lista de sons; o Coor
 2. **Nunca whoosh.** Cada som passa no teste de escuta contra "whoosh" antes de entrar.
 3. Impacto grave só em virada: poucos e fortes.
 4. Efeitos cerca de 8 a 10 dB abaixo da voz. O impacto fica em volume fixo, para não "crescer" e parecer whoosh.
-5. Silêncio de meio segundo antes ou depois de uma revelação.
+5. Silêncio curto antes ou depois de uma revelação, sempre com imagem na tela: nunca tela preta.
 6. Texto digitado: uma tecla por letra.
 7. Final em -14 LUFS.
 8. Anotar nome, autor, link e licença de cada som. Só licenças que permitem uso comercial. Baixar só com OK do dono.

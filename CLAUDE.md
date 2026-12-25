@@ -27,7 +27,7 @@ A nuvem não alcança o Flow. Pedidos de imagem vão para `recados/COORDENADOR.m
 - Subir pela API como PROGRAMADO (privado + data), com `ferramentas/programar_youtube.py`. Só o Coordenador envia: a conexão do canal fica no computador.
 - Não fazer só "história inteira em X minutos": o canal precisa se diferenciar. Ele sempre traz ideias; ouvir antes de propor.
 - Shorts: estilo APROVADO em 24/12/2026, o **mapa animado**. Modelo:
-  - Abertura com impacto: narração desde o primeiro instante, imagem nova a cada 1 s, palavras gigantes, tremor, clarão, corte para o preto com silêncio.
+  - Abertura com impacto: narração desde o primeiro instante, imagem nova a cada 1 s, palavras gigantes, tremor, clarão. **Nunca tela preta, nem por meio segundo** (reprovado pelo dono em 24/12/2026): a imagem continua até a próxima entrar.
   - Curiosidade aberta no começo e respondida só no final.
   - Fotos reais com crédito e data, e linha do tempo quando houver movimento de tropas.
   - Texto digitado letra por letra quando houver notícia ou documento.
