@@ -25,6 +25,7 @@ A nuvem não alcança o Flow. Pedidos de imagem vão para `recados/COORDENADOR.m
 - 2 vídeos longos e 3 Shorts por semana. Sem TikTok e sem Facebook por agora.
 - Ele aprova **só o vídeo final**, mas nada sobe nem é programado sem esse OK.
 - Subir pela API como PROGRAMADO (privado + data), com `ferramentas/programar_youtube.py`. Só o Coordenador envia: a conexão do canal fica no computador.
+- Longos (decisão de 24/12/2026): NÃO são guerra explicada nem investigação. São vídeos de "como era a vida de...", com o dia a dia de pessoas reais e ritmo calmo. A pegada de gancho rápido fica só nos Shorts. Próximo: "Como era a vida de um soldado brasileiro na Segunda Guerra Mundial" (roteiro em `videos/03-vida-soldado-brasileiro/roteiro.md`).
 - Não fazer só "história inteira em X minutos": o canal precisa se diferenciar. Ele sempre traz ideias; ouvir antes de propor.
 - Shorts: estilo APROVADO em 24/12/2026, o **mapa animado**. Modelo:
   - Abertura com impacto: narração desde o primeiro instante, imagem nova a cada 1 s, palavras gigantes, tremor, clarão. **Nunca tela preta, nem por meio segundo** (reprovado pelo dono em 24/12/2026): a imagem continua até a próxima entrar.
