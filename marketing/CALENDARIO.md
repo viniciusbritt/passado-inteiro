@@ -15,6 +15,6 @@ Se só um longo ficar bom na semana, ele sai no domingo.
 ## Programados
 | Data | Hora | Vídeo | Situação |
 |---|---|---|---|
-| 25/12/2026 (sexta) | 19h | Short: A notícia da vitória russa saiu no 3º dia. E foi apagada. (`cgaTQkEkgq0`) | Aprovado pelo dono e programado |
+| 25/12/2026 (sexta) | 19h | Short: A notícia da vitória russa saiu no 3º dia. E foi apagada. (`a0gVOB_SHqA`) | Aprovado pelo dono e programado |
 
 Cada vídeo só entra aqui depois do OK do dono no vídeo final.
