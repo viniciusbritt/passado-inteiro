@@ -8,7 +8,7 @@ Nunca gravar aqui: chaves, tokens, e-mail ou dado pessoal, números internos do 
 ## Quem faz o quê
 | Sessão | Onde | Faz | Não faz |
 |---|---|---|---|
-| Coordenador | PC | Liga as sessões, gera imagens no Flow, monta e renderiza | Produção em massa |
+| Coordenador | PC | Liga as sessões, gera imagens no Flow, monta e renderiza. **Faz os Shorts inteiros** (decisão do dono, 27/12/2026) | Publicar sem o OK do vídeo final |
 | Produção (com Áudio) | Nuvem | Roteiro, narração, prompts de imagem, plano de cenas, música, pacote de postagem | Publicar sem o OK do vídeo final |
 | Marketing | Nuvem | Títulos, descrições, métricas, Shorts, rascunho de respostas | Publicar ou alterar o canal sem OK |
 | Mentor | Nuvem | Crítica honesta, ideias, o que cortar | Produzir, publicar ou mudar regra |
