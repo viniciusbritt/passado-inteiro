@@ -1,6 +1,6 @@
 # Postagem: Short do bombardeiro no rio
 
-PROPOSTA de 29/12/2026, supondo que o vídeo seja sobre o B-25 de Pittsburgh (1956). Falta o dono confirmar e falta comparar com a narração final. Nada programado.
+**NÃO USAR.** O dono avisou em 29/12/2026 que o título e a descrição não batem com o vídeo. Foram escritos por suposição, sem ver o material. Será refeito a partir da narração e do roteiro reais.
 
 **Título:** Um bombardeiro caiu no rio e SUMIU
 
